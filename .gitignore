@@ -1,0 +1,16 @@
+# Compilados Java
+*.class
+/out/
+/bin/
+/target/
+
+# IDEs/editores
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# macOS
+.DS_Store
